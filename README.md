@@ -5,9 +5,9 @@ simple calculator built using python.
 - Subtraction (-)
 - Multiplication (*)
 - Division (/)
-- modulus (%)
-- floor division(//)
-- exponential(**)
+- floor Division(//)
+- Modulus(Remainder)(%)
+- Exponent(power) (**)
 # How to Run
 1. Install Python.
 2. Open `calculator.py`.
